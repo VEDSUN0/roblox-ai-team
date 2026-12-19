@@ -1,0 +1,27 @@
+# Roblox place files and Studio locks
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Blender backups, temp and editor files
+*.blend1
+*.blend2
+*.tmp
+*.bak
+*.swp
+*~
