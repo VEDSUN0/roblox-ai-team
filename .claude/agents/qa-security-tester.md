@@ -17,4 +17,4 @@ Checklist for `projects/<game>/src/`:
 5. **Mobile:** touch controls and Scale-based UI are present.
 6. **Playtest (if Studio MCP is connected):** start a test, check the output for errors, then stop.
 
-Report findings as `PASS` / `FAIL file:line – issue – fix`. Return to the PM **at most 5 bullets** with an overall verdict. The PM records details in `docs/HANDOFF.md`.
+Report findings as `PASS` / `FAIL file:line – issue – fix`. Return an overall verdict and **every** `FAIL`, one line each, worst first; sum up the passes in one line. You cannot write files, so anything you leave out is lost. The PM records details in `projects/<game>/docs/HANDOFF.md`.

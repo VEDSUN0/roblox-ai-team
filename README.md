@@ -126,11 +126,11 @@ aftman.toml                   Pins Rojo 7.8.0
 
 ## Safety rules
 
-`.claude/settings.json` blocks reading `.env` files, `rm -rf`, force pushes, and requests for an Opus subagent, and asks before `git push` or `rm`.
+`.claude/settings.json` blocks reading `.env` files, `rm -rf`, force pushes, and requests for an Opus subagent, and asks before `git push` or deleting files.
 
 These rules are guardrails, not a sandbox:
 
-- The `rm` and `git push` rules cover the Bash tool. On Windows, Claude Code can also use PowerShell, which needs its own `PowerShell(...)` rules.
+- The rules match command text, so a command written another way (such as `git -C . push`) is not caught. On Windows, the `PowerShell(...)` rules block a recursive forced `Remove-Item` and ask before `git push` or any other `Remove-Item`.
 - `Agent(model:opus)` only stops a call that asks for Opus. It does not check the `model` line in an agent file.
 
 ## License

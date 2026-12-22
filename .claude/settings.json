@@ -6,11 +6,17 @@
       "Read(./.env.*)",
       "Bash(rm -rf *)",
       "Bash(git push --force*)",
+      "Bash(git push * --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * -f*)",
+      "PowerShell(Remove-Item*-Recurse*-Force*)",
       "Agent(model:opus)"
     ],
     "ask": [
       "Bash(git push*)",
-      "Bash(rm *)"
+      "Bash(rm *)",
+      "PowerShell(git push*)",
+      "PowerShell(Remove-Item*)"
     ]
   }
 }
